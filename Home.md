@@ -1,5 +1,6 @@
 # <div align="center">Welcome to the CAOZ wiki!
 </div>
+![PresentaciónCAOZ_page-0001](https://github.com/DavidRuizE/CAOZ/assets/71421474/540648b8-2482-4f8e-85a2-bccc6635113e)
 
  
 
