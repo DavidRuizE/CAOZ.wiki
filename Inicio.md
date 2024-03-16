@@ -9,3 +9,9 @@ El aplicativo web de la tienda CAOZ es una plataforma de comercio electrónico d
 * Alberto Andres Diaz Mejia [aadiazm@eafit.edu.co](mailto:aadiazm@eafit.edu.co)
 * Daniel Pineda Velez [dpinedav@eafit.edu.co](mailto:dpinedav@eafit.edu.co)
 * David Ruiz Echeverri [druize@eafit.edu.co](mailto:druize@eafit.edu.co)
+
+
+## Acceso al entregable:
+[Entregable 1 - Base.docx](https://github.com/DavidRuizE/CAOZ/files/14625197/Entregable.1.-.Base.docx)
+
+ 
