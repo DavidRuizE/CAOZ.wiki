@@ -17,3 +17,4 @@ El aplicativo web de la tienda CAOZ es una plataforma de comercio electrónico d
 ## Entregables:
 - [Entregable 1](https://github.com/DavidRuizE/CAOZ/wiki/Entregable-1)
 - [Entregable 2](https://github.com/DavidRuizE/CAOZ/wiki/Entregable-2)
+- [Entregable 2](https://github.com/DavidRuizE/CAOZ/wiki/Entregable-2)
