@@ -31,29 +31,29 @@
  
 ## Reglas de programación:
 
-### Modelos:
-1. Utilizar modelos con una sola responsabilidad y nombres descriptivos.
-2. Seguir las convenciones de nomenclatura de Django.
-3. Utilizar índices y restricciones de clave externa apropiadamente.
+### 1. Modelos:
+* Utilizar modelos con una sola responsabilidad y nombres descriptivos.
+* Seguir las convenciones de nomenclatura de Django.
+* Utilizar índices y restricciones de clave externa apropiadamente.
 
-### Vistas y Controladores:
-1. Separar la lógica de presentación de la lógica de negocio.
-2. Utilizar decoradores de Django para proteger vistas que requieren autenticación.
-3. Evitar la lógica compleja en las vistas.
+### 2. Vistas y Controladores:
+* Separar la lógica de presentación de la lógica de negocio.
+* Utilizar decoradores de Django para proteger vistas que requieren autenticación.
+* Evitar la lógica compleja en las vistas.
 
-### Plantillas:
-1. Utilizar el sistema de plantillas de Django de manera efectiva.
-2. Extender plantillas base para reutilización de código y coherencia visual.
-3. Utilizar etiquetas de plantilla y filtros de Django.
+### 3. Plantillas:
+* Utilizar el sistema de plantillas de Django de manera efectiva.
+* Extender plantillas base para reutilización de código y coherencia visual.
+* Utilizar etiquetas de plantilla y filtros de Django.
 
-### Rutas:
-1. Definir todas las rutas URL en el archivo de urls.py, asociándolas con vistas correspondientes.
-2. Utilizar patrones de URL claros y descriptivos.
+### 4. Rutas:
+* Definir todas las rutas URL en el archivo de urls.py, asociándolas con vistas correspondientes.
+* Utilizar patrones de URL claros y descriptivos.
 
-### Pruebas:
-1. Escribir pruebas unitarias e integración para todas las funcionalidades críticas.
-2. Ejecutar pruebas regularmente para garantizar la integridad del código.
+### 5. Pruebas:
+* Escribir pruebas unitarias e integración para todas las funcionalidades críticas.
+* Ejecutar pruebas regularmente para garantizar la integridad del código.
 
-### Documentación:
-1. Documentar claramente el propósito y funcionamiento de cada modelo, vista y función importante.
-2. Mantener actualizada la documentación del proyecto.
+### 6. Documentación:
+* Documentar claramente el propósito y funcionamiento de cada modelo, vista y función importante.
+* Mantener actualizada la documentación del proyecto.
