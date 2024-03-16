@@ -57,3 +57,8 @@
 ### 6. Documentación:
 * Documentar claramente el propósito y funcionamiento de cada modelo, vista y función importante.
 * Mantener actualizada la documentación del proyecto.
+
+
+## Funcionalidades interesantes: 
+
+## Pantallazos:
