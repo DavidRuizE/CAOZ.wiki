@@ -1,7 +1,6 @@
 # <div align="center">Bienvenidos  a CAOZ</div>
 
-  - [Entregable 1](https://github.com/DavidRuizE/CAOZ/wiki/Entregable-1)
-### 
+ 
 
 ## Descripción:
 
@@ -14,3 +13,5 @@ El aplicativo web de la tienda CAOZ es una plataforma de comercio electrónico d
 * David Ruiz Echeverri [druize@eafit.edu.co](mailto:druize@eafit.edu.co)
 
 
+## Entregables:
+- [Entregable 1](https://github.com/DavidRuizE/CAOZ/wiki/Entregable-1)
