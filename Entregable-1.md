@@ -1,6 +1,6 @@
 ## Acceso al entregable:
-* [Descargar Entregable 1 - Base.docx](https://github.com/DavidRuizE/CAOZ/files/14625197/Entregable.1.-.Base.docx)
-* [Ver Entregable 1 - Base.docx](https://eafit-my.sharepoint.com/:w:/g/personal/aadiazm_eafit_edu_co/EdNFMKdbOWBMkvFpchddz2kBqEc4RPpuFh9EHN2hJDZCeA?e=zzITWD)
+* [Descargar Entregable 1 - Base.docx](https://github.com/DavidRuizE/CAOZ/files/14626277/Entregable.1.-.Base.docx)
+* [Ver Entregable 1 - Base.docx](https://eafit-my.sharepoint.com/:w:/g/personal/aadiazm_eafit_edu_co/EdUuRBwffixNk9m5NZacQRYBTspRdaEGLC1h7TpnHHlcmw?e=zU6BDW)
 
 
 
