@@ -60,17 +60,23 @@
 
 
 ## Funcionalidades interesantes: 
-### Registro e Inicio de Sesión de Usuarios: Permite a los usuarios registrarse en el sitio web y luego iniciar sesión para acceder a funcionalidades adicionales, como realizar pedidos, administrar su carrito de compras, ver su historial de compras, etc.
+### Registro e Inicio de Sesión de Usuarios: 
+Permite a los usuarios registrarse en el sitio web y luego iniciar sesión para acceder a funcionalidades adicionales, como realizar pedidos, administrar su carrito de compras, ver su historial de compras, etc.
 
-### Carrito de Compras: Los usuarios pueden agregar productos al carrito de compras, eliminar productos y ver el total de su compra antes de proceder al pago.
+### Carrito de Compras: 
+Los usuarios pueden agregar productos al carrito de compras, eliminar productos y ver el total de su compra antes de proceder al pago.
 
-### Gestión de Pedidos: Permite a los usuarios realizar pedidos de productos disponibles en el catálogo. Los usuarios pueden ver el estado de sus pedidos y recibir actualizaciones sobre el estado de envío.
+### Gestión de Pedidos: 
+Permite a los usuarios realizar pedidos de productos disponibles en el catálogo. Los usuarios pueden ver el estado de sus pedidos y recibir actualizaciones sobre el estado de envío.
 
-### Búsqueda de Productos: Implementa una función de búsqueda que permite a los usuarios encontrar rápidamente productos por nombre, categoría, precio, etc.
+### Búsqueda de Productos: 
+Implementa una función de búsqueda que permite a los usuarios encontrar rápidamente productos por nombre, categoría, precio, etc.
 
-### Interacción con Productos: Los usuarios pueden ver detalles de los productos, como su nombre, precio, disponibilidad, tallas disponibles, etc. También pueden cambiar la disponibilidad de los productos si son administradores del sitio.
+### Interacción con Productos: 
+Los usuarios pueden ver detalles de los productos, como su nombre, precio, disponibilidad, tallas disponibles, etc. También pueden cambiar la disponibilidad de los productos si son administradores del sitio.
 
-### Gestión de Usuarios: Los administradores del sitio pueden agregar, eliminar y editar usuarios, así como ver información detallada sobre los usuarios registrados.
+### Gestión de Usuarios: 
+Los administradores del sitio pueden agregar, eliminar y editar usuarios, así como ver información detallada sobre los usuarios registrados.
 
 
 ## Pantallazos:
