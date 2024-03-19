@@ -9,13 +9,13 @@
 El aplicativo web de la tienda CAOZ es una plataforma de comercio electrónico donde los usuarios pueden comprar una variedad de productos. Los usuarios pueden registrarse fácilmente, explorar productos, agregar artículos al carrito de compras y realizar pagos seguros en línea. La interfaz es intuitiva y moderna, lo que garantiza una experiencia de compra conveniente y satisfactoria.
 
 ## Tecnologias utilizadas: 
-Backend (Python):
+* Backend (Python):
 Utilizamos Python para la lógica de la aplicación, el manejo de solicitudes del cliente y la interacción con la base de datos SQLite.
 
-Frontend (HTML y CSS):
+* Frontend (HTML y CSS):
 Empleamos HTML para definir la estructura de las páginas web y CSS para estilizarlas y hacerlas atractivas.
 
-Base de Datos (SQLite):
+* Base de Datos (SQLite):
 Utilizamos SQLite para almacenar y gestionar los datos de la aplicación, definiendo su estructura con modelos de Django.
 
 ## Integrantes:
