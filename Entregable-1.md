@@ -75,8 +75,12 @@ Implementa una función de búsqueda que permite a los usuarios encontrar rápid
 ### 5. Interacción con Productos: 
 Los usuarios pueden ver detalles de los productos, como su nombre, precio, disponibilidad, tallas disponibles, etc. También pueden cambiar la disponibilidad de los productos si son administradores del sitio.
 
-### 6. Gestión de Usuarios: 
-Los administradores del sitio pueden agregar, eliminar y editar usuarios, así como ver información detallada sobre los usuarios registrados.
-
 
 ## Pantallazos:
+* ![image](https://github.com/DavidRuizE/CAOZ/assets/71421474/fa5bff2a-cd04-4fac-9114-8600dfefc47b)
+* ![image](https://github.com/DavidRuizE/CAOZ/assets/71421474/78af70a3-8da5-453e-8825-ab519eba71df)
+* ![image](https://github.com/DavidRuizE/CAOZ/assets/71421474/c35cc7f3-6429-4a4f-a195-0554b2486c30)
+* ![image](https://github.com/DavidRuizE/CAOZ/assets/71421474/99bc1bfc-35a6-4836-a753-df38f7c0f4af)
+
+
+
