@@ -81,4 +81,8 @@
 * ![image2](https://github.com/DavidRuizE/CAOZ/assets/71421474/78af70a3-8da5-453e-8825-ab519eba71df)
 * ![image3](https://github.com/DavidRuizE/CAOZ/assets/71421474/c35cc7f3-6429-4a4f-a195-0554b2486c30)
 * ![image4](https://github.com/DavidRuizE/CAOZ/assets/71421474/99bc1bfc-35a6-4836-a753-df38f7c0f4af)
+* ![image](https://github.com/DavidRuizE/CAOZ/assets/71421474/a91162b0-9f53-429f-8674-634d4e10ba08)
+* ![image](https://github.com/DavidRuizE/CAOZ/assets/71421474/33299de5-d962-4c6e-bbfa-c8ced32dd1dd)
+* 
+
 
