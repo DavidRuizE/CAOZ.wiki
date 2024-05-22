@@ -58,53 +58,24 @@
 * Documentar claramente el propósito y funcionamiento de cada modelo, vista y función importante.
 * Mantener actualizada la documentación del proyecto.
 
+## Funcionalidades Interesantes Implementadas:
 
-### Mejoras Realizadas:
-
-1. **Modelos:**
-   - Se han mejorado los nombres de los modelos para reflejar mejor su funcionalidad.
-   - Se han añadido comentarios para explicar la estructura y funcionalidad de los modelos.
-
-2. **Vistas y Controladores:**
-   - Se han separado las lógicas de negocio y presentación en las vistas.
-   - Se han utilizado decoradores de Django para proteger las vistas que requieren autenticación.
-   - Se ha refactorizado la lógica compleja en las vistas para mejorar su claridad y legibilidad.
-
-3. **Plantillas:**
-   - Se han optimizado las plantillas para utilizar eficazmente el sistema de plantillas de Django.
-   - Se ha extendido una plantilla base para reutilización de código y coherencia visual.
-   - Se han utilizado etiquetas de plantilla y filtros de Django según sea necesario.
-
-4. **Rutas:**
-   - Todas las rutas URL se han definido en el archivo `urls.py` asociándolas con las vistas correspondientes.
-   - Se han utilizado patrones de URL claros y descriptivos para facilitar el mantenimiento y la comprensión.
-
-5. **Pruebas:**
-   - Se han escrito pruebas unitarias e integración para las funcionalidades críticas.
-   - Las pruebas se ejecutan regularmente para garantizar la integridad del código y la funcionalidad correcta de la aplicación.
-
-6. **Documentación:**
-   - Se ha documentado claramente el propósito y funcionamiento de cada modelo, vista y función importante.
-   - La documentación del proyecto se ha mantenido actualizada para facilitar su comprensión y mantenimiento.
-
-### Funcionalidades Interesantes Implementadas:
-
-1. **Registro e Inicio de Sesión de Usuarios:**
+###1. Registro e Inicio de Sesión de Usuarios:
    - Permite a los usuarios registrarse en el sitio web y luego iniciar sesión para acceder a funcionalidades adicionales.
 
-2. **Carrito de Compras:**
+###2. Carrito de Compras:
    - Los usuarios pueden agregar productos al carrito de compras, eliminar productos y ver el total de su compra antes de proceder al pago.
 
-3. **Gestión de Pedidos:**
+###3. Gestión de Pedidos:
    - Los usuarios pueden realizar pedidos de productos disponibles en el catálogo y ver el estado de sus pedidos.
 
-4. **Búsqueda de Productos:**
+###4. Búsqueda de Productos:
    - Se ha implementado una función de búsqueda que permite a los usuarios encontrar rápidamente productos por nombre, categoría, precio, etc.
 
-5. **Interacción con Productos:**
+###5. Interacción con Productos:
    - Los usuarios pueden ver detalles de los productos, como su nombre, precio, disponibilidad, tallas disponibles, etc.
 
-### Pantallazos:
+## Pantallazos:
 
 * ![image1](https://github.com/DavidRuizE/CAOZ/assets/71421474/fa5bff2a-cd04-4fac-9114-8600dfefc47b)
 * ![image2](https://github.com/DavidRuizE/CAOZ/assets/71421474/78af70a3-8da5-453e-8825-ab519eba71df)
