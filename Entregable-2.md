@@ -60,19 +60,19 @@
 
 ## Funcionalidades Interesantes Implementadas:
 
-###1. Registro e Inicio de Sesión de Usuarios:
+### 1. Registro e Inicio de Sesión de Usuarios:
    - Permite a los usuarios registrarse en el sitio web y luego iniciar sesión para acceder a funcionalidades adicionales.
 
-###2. Carrito de Compras:
+### 2. Carrito de Compras:
    - Los usuarios pueden agregar productos al carrito de compras, eliminar productos y ver el total de su compra antes de proceder al pago.
 
-###3. Gestión de Pedidos:
+### 3. Gestión de Pedidos:
    - Los usuarios pueden realizar pedidos de productos disponibles en el catálogo y ver el estado de sus pedidos.
 
-###4. Búsqueda de Productos:
+### 4. Búsqueda de Productos:
    - Se ha implementado una función de búsqueda que permite a los usuarios encontrar rápidamente productos por nombre, categoría, precio, etc.
 
-###5. Interacción con Productos:
+### 5. Interacción con Productos:
    - Los usuarios pueden ver detalles de los productos, como su nombre, precio, disponibilidad, tallas disponibles, etc.
 
 ## Pantallazos:
